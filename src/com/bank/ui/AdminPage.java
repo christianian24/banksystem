@@ -26,8 +26,8 @@ public class AdminPage extends javax.swing.JFrame {
         
         initComponents();
         
-        UpperPanel.setBorder(LineBorderUtil.createBottomBorder(new java.awt.Color(30, 59, 138), 3));
-        
+        UpperPanel.setBorder(LineBorderUtil.createBottomBorder(new java.awt.Color(203, 203, 203), 3));
+        LeftPanel.setBorder(LineBorderUtil.createRightBorder(new java.awt.Color(203, 203, 203), 3));
         // Set max size 1400x900 using FrameUtil
         com.bank.utils.FrameUtil.setMaxSize(this, 1400, 900);
         this.setResizable(false);
@@ -42,47 +42,39 @@ public class AdminPage extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jTabbedPane1 = new javax.swing.JTabbedPane();
-        jPanel2 = new javax.swing.JPanel();
-        jPanel3 = new javax.swing.JPanel();
-        jPanel1 = new javax.swing.JPanel();
         UpperPanel = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
-        jPanel4 = new javax.swing.JPanel();
+        LogoutBtn = new javax.swing.JButton();
+        LeftPanel = new javax.swing.JPanel();
+        ApplicationsBtn = new javax.swing.JButton();
+        UsersBtn = new javax.swing.JButton();
+        OverViewBtn1 = new javax.swing.JButton();
+        jTabbedPane2 = new javax.swing.JTabbedPane();
+        OverViewPanel = new javax.swing.JPanel();
+        TotalAccountsPanel = new javax.swing.JPanel();
+        jLabel4 = new javax.swing.JLabel();
+        DailyTransactionsPanel = new javax.swing.JPanel();
+        jLabel5 = new javax.swing.JLabel();
+        PendingApprovalsPanel = new javax.swing.JPanel();
+        jLabel6 = new javax.swing.JLabel();
+        SystemAlertsPanel = new javax.swing.JPanel();
+        jLabel7 = new javax.swing.JLabel();
+        jLabel2 = new javax.swing.JLabel();
+        jLabel3 = new javax.swing.JLabel();
+        ReviewTransaction = new javax.swing.JPanel();
+        GenerateReports = new javax.swing.JPanel();
+        SystemSettings = new javax.swing.JPanel();
+        RecentTransactionPanel = new javax.swing.JPanel();
+        jLabel9 = new javax.swing.JLabel();
+        PendingApplications = new javax.swing.JPanel();
+        jLabel8 = new javax.swing.JLabel();
+        UsersPanel = new javax.swing.JPanel();
+        ApplicationsPanel = new javax.swing.JPanel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setPreferredSize(new java.awt.Dimension(1400, 900));
+        getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
-        jPanel2.setLayout(jPanel2Layout);
-        jPanel2Layout.setHorizontalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 1219, Short.MAX_VALUE)
-        );
-        jPanel2Layout.setVerticalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 1309, Short.MAX_VALUE)
-        );
-
-        jTabbedPane1.addTab("tab2", jPanel2);
-
-        javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
-        jPanel3.setLayout(jPanel3Layout);
-        jPanel3Layout.setHorizontalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 1219, Short.MAX_VALUE)
-        );
-        jPanel3Layout.setVerticalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 1309, Short.MAX_VALUE)
-        );
-
-        jTabbedPane1.addTab("tab3", jPanel3);
-
-        jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
-        jTabbedPane1.addTab("tab1", jPanel1);
-
-        UpperPanel.setBackground(new java.awt.Color(204, 255, 204));
+        UpperPanel.setBackground(new java.awt.Color(255, 255, 255));
         UpperPanel.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -90,31 +82,304 @@ public class AdminPage extends javax.swing.JFrame {
         jLabel1.setText("SecureBank Pro");
         UpperPanel.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(84, 13, -1, 31));
 
-        jPanel4.setBackground(new java.awt.Color(255, 255, 255));
-        jPanel4.setLayout(new java.awt.GridLayout());
+        LogoutBtn.setText("Logout");
+        LogoutBtn.setBorder(javax.swing.BorderFactory.createEmptyBorder(1, 1, 1, 1));
+        LogoutBtn.setMaximumSize(new java.awt.Dimension(100, 30));
+        LogoutBtn.setMinimumSize(new java.awt.Dimension(100, 30));
+        LogoutBtn.setPreferredSize(new java.awt.Dimension(100, 30));
+        UpperPanel.add(LogoutBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(1280, 20, 90, -1));
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(layout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(jPanel4, javax.swing.GroupLayout.PREFERRED_SIZE, 163, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jTabbedPane1)
-                .addContainerGap())
-            .addComponent(UpperPanel, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+        getContentPane().add(UpperPanel, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 1400, 61));
+
+        LeftPanel.setBackground(new java.awt.Color(255, 255, 255));
+        LeftPanel.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        ApplicationsBtn.setText("Applications");
+        ApplicationsBtn.setBorder(null);
+        ApplicationsBtn.setMaximumSize(new java.awt.Dimension(100, 30));
+        ApplicationsBtn.setMinimumSize(new java.awt.Dimension(100, 30));
+        ApplicationsBtn.setPreferredSize(new java.awt.Dimension(100, 30));
+        LeftPanel.add(ApplicationsBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 150, 150, -1));
+
+        UsersBtn.setText("Users");
+        UsersBtn.setBorder(null);
+        UsersBtn.setMaximumSize(new java.awt.Dimension(100, 30));
+        UsersBtn.setMinimumSize(new java.awt.Dimension(100, 30));
+        UsersBtn.setPreferredSize(new java.awt.Dimension(100, 30));
+        LeftPanel.add(UsersBtn, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 110, 150, -1));
+
+        OverViewBtn1.setText("OverView");
+        OverViewBtn1.setBorder(null);
+        OverViewBtn1.setMaximumSize(new java.awt.Dimension(100, 30));
+        OverViewBtn1.setMinimumSize(new java.awt.Dimension(100, 30));
+        OverViewBtn1.setPreferredSize(new java.awt.Dimension(100, 30));
+        LeftPanel.add(OverViewBtn1, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 70, 150, -1));
+
+        getContentPane().add(LeftPanel, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 60, 170, 840));
+
+        jTabbedPane2.setBackground(new java.awt.Color(255, 255, 255));
+
+        OverViewPanel.setBackground(new java.awt.Color(249, 249, 249));
+
+        TotalAccountsPanel.setBackground(new java.awt.Color(255, 255, 255));
+
+        jLabel4.setText("Total Accounts");
+
+        javax.swing.GroupLayout TotalAccountsPanelLayout = new javax.swing.GroupLayout(TotalAccountsPanel);
+        TotalAccountsPanel.setLayout(TotalAccountsPanelLayout);
+        TotalAccountsPanelLayout.setHorizontalGroup(
+            TotalAccountsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(TotalAccountsPanelLayout.createSequentialGroup()
+                .addGap(20, 20, 20)
+                .addComponent(jLabel4)
+                .addContainerGap(165, Short.MAX_VALUE))
         );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(layout.createSequentialGroup()
-                .addComponent(UpperPanel, javax.swing.GroupLayout.DEFAULT_SIZE, 60, Short.MAX_VALUE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jTabbedPane1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jPanel4, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 1358, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addContainerGap())
+        TotalAccountsPanelLayout.setVerticalGroup(
+            TotalAccountsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(TotalAccountsPanelLayout.createSequentialGroup()
+                .addGap(25, 25, 25)
+                .addComponent(jLabel4)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
+
+        DailyTransactionsPanel.setBackground(new java.awt.Color(255, 255, 255));
+
+        jLabel5.setText("Daily Transactions");
+
+        javax.swing.GroupLayout DailyTransactionsPanelLayout = new javax.swing.GroupLayout(DailyTransactionsPanel);
+        DailyTransactionsPanel.setLayout(DailyTransactionsPanelLayout);
+        DailyTransactionsPanelLayout.setHorizontalGroup(
+            DailyTransactionsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(DailyTransactionsPanelLayout.createSequentialGroup()
+                .addGap(20, 20, 20)
+                .addComponent(jLabel5)
+                .addContainerGap(149, Short.MAX_VALUE))
+        );
+        DailyTransactionsPanelLayout.setVerticalGroup(
+            DailyTransactionsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(DailyTransactionsPanelLayout.createSequentialGroup()
+                .addGap(25, 25, 25)
+                .addComponent(jLabel5)
+                .addContainerGap(91, Short.MAX_VALUE))
+        );
+
+        PendingApprovalsPanel.setBackground(new java.awt.Color(255, 255, 255));
+
+        jLabel6.setText("Pending Approvals");
+
+        javax.swing.GroupLayout PendingApprovalsPanelLayout = new javax.swing.GroupLayout(PendingApprovalsPanel);
+        PendingApprovalsPanel.setLayout(PendingApprovalsPanelLayout);
+        PendingApprovalsPanelLayout.setHorizontalGroup(
+            PendingApprovalsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(PendingApprovalsPanelLayout.createSequentialGroup()
+                .addGap(20, 20, 20)
+                .addComponent(jLabel6)
+                .addContainerGap(145, Short.MAX_VALUE))
+        );
+        PendingApprovalsPanelLayout.setVerticalGroup(
+            PendingApprovalsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(PendingApprovalsPanelLayout.createSequentialGroup()
+                .addGap(25, 25, 25)
+                .addComponent(jLabel6)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+
+        SystemAlertsPanel.setBackground(new java.awt.Color(255, 255, 255));
+
+        jLabel7.setText("System Alerts");
+
+        javax.swing.GroupLayout SystemAlertsPanelLayout = new javax.swing.GroupLayout(SystemAlertsPanel);
+        SystemAlertsPanel.setLayout(SystemAlertsPanelLayout);
+        SystemAlertsPanelLayout.setHorizontalGroup(
+            SystemAlertsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(SystemAlertsPanelLayout.createSequentialGroup()
+                .addGap(20, 20, 20)
+                .addComponent(jLabel7)
+                .addContainerGap(174, Short.MAX_VALUE))
+        );
+        SystemAlertsPanelLayout.setVerticalGroup(
+            SystemAlertsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(SystemAlertsPanelLayout.createSequentialGroup()
+                .addGap(25, 25, 25)
+                .addComponent(jLabel7)
+                .addContainerGap(91, Short.MAX_VALUE))
+        );
+
+        jLabel2.setBackground(new java.awt.Color(255, 255, 255));
+        jLabel2.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        jLabel2.setText("Admin Dashboard");
+
+        jLabel3.setText("Comprehensive system oversight and banking operations management");
+
+        ReviewTransaction.setBackground(new java.awt.Color(255, 255, 255));
+
+        javax.swing.GroupLayout ReviewTransactionLayout = new javax.swing.GroupLayout(ReviewTransaction);
+        ReviewTransaction.setLayout(ReviewTransactionLayout);
+        ReviewTransactionLayout.setHorizontalGroup(
+            ReviewTransactionLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 350, Short.MAX_VALUE)
+        );
+        ReviewTransactionLayout.setVerticalGroup(
+            ReviewTransactionLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 0, Short.MAX_VALUE)
+        );
+
+        GenerateReports.setBackground(new java.awt.Color(255, 255, 255));
+
+        javax.swing.GroupLayout GenerateReportsLayout = new javax.swing.GroupLayout(GenerateReports);
+        GenerateReports.setLayout(GenerateReportsLayout);
+        GenerateReportsLayout.setHorizontalGroup(
+            GenerateReportsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 350, Short.MAX_VALUE)
+        );
+        GenerateReportsLayout.setVerticalGroup(
+            GenerateReportsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 80, Short.MAX_VALUE)
+        );
+
+        SystemSettings.setBackground(new java.awt.Color(255, 255, 255));
+
+        javax.swing.GroupLayout SystemSettingsLayout = new javax.swing.GroupLayout(SystemSettings);
+        SystemSettings.setLayout(SystemSettingsLayout);
+        SystemSettingsLayout.setHorizontalGroup(
+            SystemSettingsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 350, Short.MAX_VALUE)
+        );
+        SystemSettingsLayout.setVerticalGroup(
+            SystemSettingsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 80, Short.MAX_VALUE)
+        );
+
+        RecentTransactionPanel.setBackground(new java.awt.Color(255, 255, 255));
+
+        jLabel9.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel9.setText("Recent Transactions");
+
+        javax.swing.GroupLayout RecentTransactionPanelLayout = new javax.swing.GroupLayout(RecentTransactionPanel);
+        RecentTransactionPanel.setLayout(RecentTransactionPanelLayout);
+        RecentTransactionPanelLayout.setHorizontalGroup(
+            RecentTransactionPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(RecentTransactionPanelLayout.createSequentialGroup()
+                .addGap(28, 28, 28)
+                .addComponent(jLabel9, javax.swing.GroupLayout.PREFERRED_SIZE, 181, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(346, Short.MAX_VALUE))
+        );
+        RecentTransactionPanelLayout.setVerticalGroup(
+            RecentTransactionPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(RecentTransactionPanelLayout.createSequentialGroup()
+                .addGap(27, 27, 27)
+                .addComponent(jLabel9, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addGap(343, 343, 343))
+        );
+
+        PendingApplications.setBackground(new java.awt.Color(255, 255, 255));
+
+        jLabel8.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel8.setText("Pending Applications");
+
+        javax.swing.GroupLayout PendingApplicationsLayout = new javax.swing.GroupLayout(PendingApplications);
+        PendingApplications.setLayout(PendingApplicationsLayout);
+        PendingApplicationsLayout.setHorizontalGroup(
+            PendingApplicationsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(PendingApplicationsLayout.createSequentialGroup()
+                .addGap(27, 27, 27)
+                .addComponent(jLabel8)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        PendingApplicationsLayout.setVerticalGroup(
+            PendingApplicationsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(PendingApplicationsLayout.createSequentialGroup()
+                .addGap(23, 23, 23)
+                .addComponent(jLabel8, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(347, Short.MAX_VALUE))
+        );
+
+        javax.swing.GroupLayout OverViewPanelLayout = new javax.swing.GroupLayout(OverViewPanel);
+        OverViewPanel.setLayout(OverViewPanelLayout);
+        OverViewPanelLayout.setHorizontalGroup(
+            OverViewPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(OverViewPanelLayout.createSequentialGroup()
+                .addGap(42, 42, 42)
+                .addGroup(OverViewPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addGroup(OverViewPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                        .addComponent(jLabel3, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(jLabel2, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.PREFERRED_SIZE, 377, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(OverViewPanelLayout.createSequentialGroup()
+                        .addComponent(ReviewTransaction, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(GenerateReports, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(29, 29, 29)
+                        .addComponent(SystemSettings, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(OverViewPanelLayout.createSequentialGroup()
+                        .addComponent(TotalAccountsPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(DailyTransactionsPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(PendingApprovalsPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(SystemAlertsPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(OverViewPanelLayout.createSequentialGroup()
+                        .addComponent(RecentTransactionPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(PendingApplications, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                .addContainerGap(80, Short.MAX_VALUE))
+        );
+        OverViewPanelLayout.setVerticalGroup(
+            OverViewPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(OverViewPanelLayout.createSequentialGroup()
+                .addGap(37, 37, 37)
+                .addComponent(jLabel2)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(jLabel3)
+                .addGap(12, 12, 12)
+                .addGroup(OverViewPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(DailyTransactionsPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGroup(OverViewPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                        .addComponent(TotalAccountsPanel, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(PendingApprovalsPanel, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(SystemAlertsPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addGap(18, 18, 18)
+                .addGroup(OverViewPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(OverViewPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                        .addComponent(SystemSettings, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(ReviewTransaction, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                    .addComponent(GenerateReports, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addGroup(OverViewPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(RecentTransactionPanel, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(PendingApplications, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(94, Short.MAX_VALUE))
+        );
+
+        jTabbedPane2.addTab("OverView", OverViewPanel);
+
+        javax.swing.GroupLayout UsersPanelLayout = new javax.swing.GroupLayout(UsersPanel);
+        UsersPanel.setLayout(UsersPanelLayout);
+        UsersPanelLayout.setHorizontalGroup(
+            UsersPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 1442, Short.MAX_VALUE)
+        );
+        UsersPanelLayout.setVerticalGroup(
+            UsersPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 845, Short.MAX_VALUE)
+        );
+
+        jTabbedPane2.addTab("Users", UsersPanel);
+
+        javax.swing.GroupLayout ApplicationsPanelLayout = new javax.swing.GroupLayout(ApplicationsPanel);
+        ApplicationsPanel.setLayout(ApplicationsPanelLayout);
+        ApplicationsPanelLayout.setHorizontalGroup(
+            ApplicationsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 1442, Short.MAX_VALUE)
+        );
+        ApplicationsPanelLayout.setVerticalGroup(
+            ApplicationsPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 845, Short.MAX_VALUE)
+        );
+
+        jTabbedPane2.addTab("Applications", ApplicationsPanel);
+
+        getContentPane().add(jTabbedPane2, new org.netbeans.lib.awtextra.AbsoluteConstraints(169, 20, -1, 880));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -145,12 +410,33 @@ public class AdminPage extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton ApplicationsBtn;
+    private javax.swing.JPanel ApplicationsPanel;
+    private javax.swing.JPanel DailyTransactionsPanel;
+    private javax.swing.JPanel GenerateReports;
+    private javax.swing.JPanel LeftPanel;
+    private javax.swing.JButton LogoutBtn;
+    private javax.swing.JButton OverViewBtn1;
+    private javax.swing.JPanel OverViewPanel;
+    private javax.swing.JPanel PendingApplications;
+    private javax.swing.JPanel PendingApprovalsPanel;
+    private javax.swing.JPanel RecentTransactionPanel;
+    private javax.swing.JPanel ReviewTransaction;
+    private javax.swing.JPanel SystemAlertsPanel;
+    private javax.swing.JPanel SystemSettings;
+    private javax.swing.JPanel TotalAccountsPanel;
     private javax.swing.JPanel UpperPanel;
+    private javax.swing.JButton UsersBtn;
+    private javax.swing.JPanel UsersPanel;
     private javax.swing.JLabel jLabel1;
-    private javax.swing.JPanel jPanel1;
-    private javax.swing.JPanel jPanel2;
-    private javax.swing.JPanel jPanel3;
-    private javax.swing.JPanel jPanel4;
-    private javax.swing.JTabbedPane jTabbedPane1;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
+    private javax.swing.JLabel jLabel5;
+    private javax.swing.JLabel jLabel6;
+    private javax.swing.JLabel jLabel7;
+    private javax.swing.JLabel jLabel8;
+    private javax.swing.JLabel jLabel9;
+    private javax.swing.JTabbedPane jTabbedPane2;
     // End of variables declaration//GEN-END:variables
 }
